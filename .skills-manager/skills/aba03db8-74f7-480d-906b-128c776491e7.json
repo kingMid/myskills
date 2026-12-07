@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aba03db8-74f7-480d-906b-128c776491e7",
+  "path": "golang-testing",
+  "path_key": "golang-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

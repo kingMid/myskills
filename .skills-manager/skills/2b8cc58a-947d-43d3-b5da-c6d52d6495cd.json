@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b8cc58a-947d-43d3-b5da-c6d52d6495cd",
+  "path": "writing-plans",
+  "path_key": "writing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

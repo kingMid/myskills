@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f51bdaf-5ed2-45a4-a5dc-cb7a4fec8437",
+  "path": "vue-best-practices",
+  "path_key": "vue-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

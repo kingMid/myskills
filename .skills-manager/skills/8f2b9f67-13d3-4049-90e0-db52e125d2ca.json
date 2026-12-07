@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f2b9f67-13d3-4049-90e0-db52e125d2ca",
+  "path": "golang-concurrency",
+  "path_key": "golang-concurrency",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

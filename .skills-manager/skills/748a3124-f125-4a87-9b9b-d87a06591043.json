@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "748a3124-f125-4a87-9b9b-d87a06591043",
+  "path": "subagent-driven-development",
+  "path_key": "subagent-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
