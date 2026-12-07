@@ -21,6 +21,12 @@ skill 列表：
 | 6. 独立代码评审 | `code-review` | 981.1K (`mattpocock/skills`) | 对合入后的代码执行结构化双轴评审（规范一致性 + Spec 对齐），排查模块耦合、潜在 Bug 与过度设计。 |
 | 7. 交付前真实校验 | `verification-before-completion` | 305K (`obra/superpowers`) | 交付前最后铁律门禁：要求必须实际运行构建、单测、竞态检测并观察到通过结果后，才允许宣称交付完成。 |
 
+
+## 如何使用
+1.小问题：直接说“修复房间列表偶发不刷新的问题” → AI 会按 S 级 自动走定位、测试和 verification-before-completion。
+2.做常规功能：说“新增一个动态点赞列表弹窗（M 级）” → AI 自动先定契约和 UI 状态，再 TDD 编码和浏览器实测。
+3.做大型长需求：直接贴出你的长文档并说“按 L 级流程推进这个需求” → AI 自动先走 brainstorming + 契约/UI 冻结并等你确认，再分阶段拆任务合入。
+
 ## 1. 工作流总则（进入开发前先自检仓库）
 1. **先识别技术栈**：开工前先读取项目根目录配置文件（如 `package.json`、`go.mod`、`pyproject.toml`、`Cargo.toml`、`pom.xml`、`docker-compose.yml` 等），明确前后端框架、目录边界、构建与测试命令。
 2. **垂直栈 Skill 自动叠加**：若当前环境已安装对应语言/框架的垂直 Skill（如 `golang-concurrency`、`golang-testing`、`vue-best-practices` 等），在对应模块开发中自动启用；若无对应垂直 Skill，则遵守该技术栈生产级最佳实践。
@@ -78,3 +84,4 @@ skill 列表：
 2. **自动化测试与竞态/覆盖检查**（如 `go test -race ./...`、`vitest`、`pytest`、`jest` 等）；
 3. **生产构建校验**（如 `npm run build`、`go build`、`docker compose build` 等）；
 4. **涉及 UI 或全栈链路时**：启动服务并通过真实浏览器验证核心页面渲染、交互与无控制台异常。
+
