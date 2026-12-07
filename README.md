@@ -1,3 +1,10 @@
+
+
+
+
+# AGENTS.md — 通用全栈 AI 研发路由与质量规范
+
+skill 列表：
 | 所属流程阶段 | Skill 名称 | 安装量 & 来源 | 核心作用 |
 | :--- | :--- | :--- | :--- |
 | 0. 需求澄清与冻结 | `brainstorming` | 457.5K (`obra/superpowers`) | 编码前反问澄清模糊需求、边界条件与异常流，收敛成结构化需求与可测验收标准（AC），保证实现不跑偏。 |
@@ -13,10 +20,6 @@
 | 5. 联调与 E2E 测试 | `webapp-testing` | 225.1K (`anthropics/skills`) | 驱动真实浏览器对 Web 应用进行端到端流程测试、表单/按钮交互验证、控制台排错与界面截图验收。 |
 | 6. 独立代码评审 | `code-review` | 981.1K (`mattpocock/skills`) | 对合入后的代码执行结构化双轴评审（规范一致性 + Spec 对齐），排查模块耦合、潜在 Bug 与过度设计。 |
 | 7. 交付前真实校验 | `verification-before-completion` | 305K (`obra/superpowers`) | 交付前最后铁律门禁：要求必须实际运行构建、单测、竞态检测并观察到通过结果后，才允许宣称交付完成。 |
-
-
-
-# AGENTS.md — 通用全栈 AI 研发路由与质量规范
 
 ## 1. 工作流总则（进入开发前先自检仓库）
 1. **先识别技术栈**：开工前先读取项目根目录配置文件（如 `package.json`、`go.mod`、`pyproject.toml`、`Cargo.toml`、`pom.xml`、`docker-compose.yml` 等），明确前后端框架、目录边界、构建与测试命令。
